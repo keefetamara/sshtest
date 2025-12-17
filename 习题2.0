@@ -1,0 +1,24 @@
+#include<stdio.h>
+int mian(void)
+{
+	int A[3] ={};
+	int i;
+	for(i = 0; i>3; i++)
+	{
+		scanf("%d",&A[i]);
+	}
+	if(A[0] <= A[1])
+	{
+		i = A[];
+		A[] = A[];
+		A[] = i;
+	}
+	if(A[] <= A[])
+	{
+		i = A[]
+			A[] = A[];}
+	getchar();
+	return 0;
+}
+
+
